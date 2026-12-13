@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Threat-Driven Systematic Review of Privacy-Preserving Machine Learning</title>
+<meta name="description" content="A threat-driven systematic review of privacy-preserving machine learning (under review, Journal of Cybersecurity): five attack vectors mapped to DP, FL, SMPC and HE defenses, six frameworks assessed, and the privacy–hallucination trade-off in RAG.">
+<!-- Google Scholar indexing -->
+<meta name="citation_title" content="A Threat-Driven Systematic Review of Privacy-Preserving Machine Learning: Mapping Attacks, Defenses, and Framework Maturity (2017–2025)">
+<meta name="citation_author" content="Shareef, Mohammed Saad">
+<meta name="citation_author" content="Ahmed, Syed Ahsan">
+<meta name="citation_author_institution" content="Lords Institute of Engineering and Technology">
+<meta name="citation_publication_date" content="2026">
+<meta name="citation_pdf_url" content="https://saad-research.github.io/files/jocs-ppml-review-preprint.pdf">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main class="paper-page">
+
+<a class="back" href="../">← Mohammed Saad Shareef</a>
+
+<header class="paper-head">
+<p class="kicker">Journal of Cybersecurity (Oxford University Press) · Under review</p>
+<h1>A Threat-Driven Systematic Review of Privacy-Preserving Machine Learning: Mapping Attacks, Defenses, and Framework Maturity (2017–2025)</h1>
+<p class="authors"><a href="../">Mohammed Saad Shareef</a>, Syed Ahsan Ahmed</p>
+<p class="venue">Lords Institute of Engineering and Technology, Hyderabad</p>
+<div class="buttons">
+<a href="../files/jocs-ppml-review-preprint.pdf">Preprint (PDF)</a>
+</div>
+</header>
+
+<div class="paper-body">
+<div>
+<section>
+<h2><span class="num">01</span>Abstract</h2>
+<p>Machine learning now underpins critical systems across healthcare, finance, and public-sector infrastructure, yet the data these systems depend on remains persistently vulnerable to sophisticated privacy attacks. This paper offers a threat-driven systematic review of Privacy-Preserving Machine Learning (PPML), linking five canonical adversarial vectors—membership inference, model inversion, data extraction, poisoning and backdoors, and gradient leakage—to practical defensive primitives across Differential Privacy (DP), Federated Learning (FL), Secure Multi-Party Computation (SMPC), and Homomorphic Encryption (HE). We evaluate representative frameworks—Opacus, TensorFlow Privacy, Flower, FATE, CrypTen, and TenSEAL—against criteria of usability, scalability, and deployment maturity, distilling the findings into a practitioner-oriented decision checklist and a compact decision tree for selecting defenses under real operational constraints. We further identify near-term research directions, including DP-based fine-tuning of large language models (LLMs), privacy-aware synthetic-data pipelines, and hybrid cryptographic–DP approaches for federated and split learning. Critically, we surface emerging challenges at the intersection of PPML and generative AI: privacy leakage in retrieval-augmented generation (RAG) pipelines, membership inference on preference alignment data, and the under-studied privacy–hallucination trade-off that arises when DP noise degrades factual fidelity in LLM outputs. A companion repository releases fully reproducible DP-SGD privacy-accounting notebooks, threat–defense mappings, and framework maturity scores. Our goal throughout is to translate theoretical PPML guarantees into operationally deployable guidance for practitioners building trustworthy AI.</p>
+</section>
+
+<section>
+<h2><span class="num">02</span>At a glance</h2>
+<div class="numbers">
+<div><b>5</b><span>attack vectors, each mapped to concrete defenses</span></div>
+<div><b>4</b><span>defense paradigms: DP, FL, SMPC and HE</span></div>
+<div><b>6</b><span>open-source frameworks assessed for deployment maturity</span></div>
+</div>
+<figure class="figure">
+<img src="threat-defense-map.png" alt="Diagram linking five attacks to defenses and to the tools that implement them" width="1709" height="338">
+<figcaption>The threat-to-defense map at the core of the review: each attack vector is linked to the defenses that mitigate it, and each defense to the tools practitioners can use today.</figcaption>
+</figure>
+<p>The review closes on an open problem: when differential-privacy noise is added to LLM fine-tuning, it degrades exactly the rare factual associations that RAG deployments rely on, so stronger privacy can show up as more hallucination. We argue that mapping this privacy–hallucination frontier is the highest-priority open problem for the field.</p>
+</section>
+
+<section>
+<h2><span class="num">03</span>Cite</h2>
+<pre>@unpublished{shareef2026ppmlreview,
+  title  = {A Threat-Driven Systematic Review of Privacy-Preserving Machine Learning: Mapping Attacks, Defenses, and Framework Maturity (2017--2025)},
+  author = {Shareef, Mohammed Saad and Ahmed, Syed Ahsan},
+  note   = {Under review at the Journal of Cybersecurity},
+  year   = {2026},
+  url    = {https://saad-research.github.io/ppml-review/}
+}</pre>
+</section>
+</div>
+
+<figure class="poster-side">
+<a href="../files/jocs-ppml-review-preprint.pdf"><img src="paper-preview.jpg" alt="First page of the review preprint" width="935" height="1210"></a>
+<figcaption>Preprint, 22 pages. Click for the full PDF.</figcaption>
+</figure>
+</div>
+
+<footer>Questions: <a href="mailto:saad.mohammed.shareef@gmail.com">saad.mohammed.shareef@gmail.com</a></footer>
+</main>
+</body>
+</html>
