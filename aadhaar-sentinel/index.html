@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aadhaar-Sentinel: Dual-Metric Anomaly Detection for India's Identity Infrastructure</title>
+<meta name="description" content="Aadhaar-Sentinel (IEEE BigData 2026, Industry and Government track): separating capacity stress from identity-integrity lag across 4.9M public UIDAI records, with the IndiaID-Bench dataset. Paper, dataset, code.">
+<!-- Google Scholar indexing -->
+<meta name="citation_title" content="Aadhaar-Sentinel: Dual-Metric Anomaly Detection for India's Identity Infrastructure">
+<meta name="citation_author" content="Shareef, Mohammed Saad">
+<meta name="citation_publication_date" content="2026/12">
+<meta name="citation_conference_title" content="IEEE International Conference on Big Data (BigData 2026)">
+<meta name="citation_pdf_url" content="https://saad-research.github.io/files/aadhaar-sentinel-ieee-bigdata-2026.pdf">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main class="paper-page">
+
+<a class="back" href="../">← Mohammed Saad Shareef</a>
+
+<header class="paper-head">
+<p class="kicker">IEEE BigData 2026 · Industry and Government Track</p>
+<h1>Aadhaar-Sentinel: Dual-Metric Anomaly Detection for India's Identity Infrastructure</h1>
+<p class="authors"><a href="../">Mohammed Saad Shareef</a></p>
+<p class="venue">Independent Researcher, Hyderabad</p>
+<div class="buttons">
+<a href="../files/aadhaar-sentinel-ieee-bigdata-2026.pdf">Paper (PDF)</a>
+<a href="https://doi.org/10.5281/zenodo.21507204">IndiaID-Bench dataset (Zenodo)</a>
+<a href="https://github.com/saad-research/Aadhaar-Sentinel">Code</a>
+</div>
+</header>
+
+<div class="paper-body">
+<div>
+<section>
+<h2><span class="num">01</span>Abstract</h2>
+<p>Operational dashboards for India's Aadhaar identity infrastructure report enrolment and update volumes at state and district level, a resolution at which two distinct failure modes are structurally invisible: capacity stress, where activity outstrips local population, and integrity lag, where demographic records change without biometric re-verification. We present a framework that separates these failure modes by construction. Three public UIDAI data streams spanning 4.9 million records are joined at PINCODE resolution to population denominators projected from Census 2011 via official growth rates, in the absence of a 2021 census, and reduced to dual metrics: population-normalised activity for capacity and a demographic-to-biometric processing ratio for integrity. Over 32,898 PINCODEs, we deploy a statistical baseline, Isolation Forest, and Local Outlier Factor, and characterise, rather than assume, their agreement structure: the Isolation Forest flag set is fully contained in the univariate baseline, contributing severity ranking rather than novel detection, while 80 percent of Local Outlier Factor flags are invisible to both other methods, extending coverage to a distinct local-anomaly class. Density-adaptive clustering of the flagged set recovers three interpretable anomaly regimes that a fixed-radius baseline collapses into one. Sensitivity analysis delimits which conclusions are robust to analyst choices. Case studies include a PINCODE recording 193 demographic updates against zero biometric re-verifications in a district whose aggregate statistics are unremarkable. The derived dataset, reconciliation crosswalk, and pipeline are released as IndiaID-Bench, to our knowledge the first formally documented, reproducible PINCODE-resolution UIDAI–Census–RGI compilation available as a versioned, citable artefact.</p>
+</section>
+
+<section>
+<h2><span class="num">02</span>Results at a glance</h2>
+<div class="numbers">
+<div><b>4.9M</b><span>public UIDAI records, 32,898 PINCODEs</span></div>
+<div><b>100%</b><span>of Isolation Forest flags already caught by a simple baseline</span></div>
+<div><b>80%</b><span>of Local Outlier Factor flags missed by both other methods</span></div>
+</div>
+<figure class="figure">
+<img src="fig1.png" alt="Log-log scatter of population-normalised activity against demographic-to-biometric ratio for all PINCODEs, coloured by which detector flagged them" width="1600" height="750">
+<figcaption>Every PINCODE, coloured by which detector flagged it. Isolation Forest flags sit at the global extremes; Local Outlier Factor flags sit in moderate regions that threshold-based audits never surface. The annotated point records 193 demographic updates and no biometric re-verification, in a district whose aggregate ratio is 0.64.</figcaption>
+</figure>
+</section>
+
+<section>
+<h2><span class="num">03</span>Cite</h2>
+<pre>@inproceedings{shareef2026aadhaarsentinel,
+  title     = {Aadhaar-Sentinel: Dual-Metric Anomaly Detection for India's Identity Infrastructure},
+  author    = {Shareef, Mohammed Saad},
+  booktitle = {IEEE International Conference on Big Data (BigData), Industry and Government Track},
+  year      = {2026},
+  url       = {https://saad-research.github.io/aadhaar-sentinel/}
+}
+
+@dataset{shareef2026indiaidbench,
+  title     = {{IndiaID-Bench}},
+  author    = {Shareef, Mohammed Saad},
+  publisher = {Zenodo},
+  year      = {2026},
+  doi       = {10.5281/zenodo.21507204}
+}</pre>
+</section>
+</div>
+
+<figure class="poster-side">
+<a href="../files/aadhaar-sentinel-ieee-bigdata-2026.pdf"><img src="paper-preview.jpg" alt="First page of the Aadhaar-Sentinel paper" width="935" height="1210"></a>
+<figcaption>Short paper, 6 pages. Click for the full PDF.</figcaption>
+</figure>
+</div>
+
+<footer>Questions: <a href="mailto:saad.mohammed.shareef@gmail.com">saad.mohammed.shareef@gmail.com</a></footer>
+</main>
+</body>
+</html>
